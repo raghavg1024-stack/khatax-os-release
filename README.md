@@ -177,3 +177,8 @@ The configured release uses Sarvam recognition, Gemini language understanding wi
 This is a one-shop hackathon build. It does not implement inventory, suppliers, GST filing, money transfers, multi-tenant SaaS accounts, or unlimited conversational memory. Physical microphone quality in a noisy shop still needs a human test. A public multi-shop service requires application authentication and tenant authorization.
 
 The original brief ended at DukaanOS “Support multiple acti…”. Multi-action commands implement the visible requirement; unseen features are not claimed. For growth, prioritize paginated aggregates, separate preview databases, backups/recovery, and real-world microphone testing while preserving the financial confirmation boundary.
+
+## Release repository
+
+This repository contains the KhataX OS application source. Pushes to main are connected to the existing khatax-os Vercel project. Database and AI credentials are managed as server-only Vercel environment variables and are excluded from Git. The Shop Autopilot proposal is planned work and is not implemented in this release.
+
